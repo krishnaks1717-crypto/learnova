@@ -1,1 +1,102 @@
 
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEARNOVA - Learn Beyond Limits</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#081226;color:white;font-family:Arial,sans-serif}
+header{padding:20px;background:#101f38;border-bottom:1px solid #345}
+.logo{font-size:27px;font-weight:bold;color:#55e1df}
+.hero{text-align:center;padding:55px 18px;background:linear-gradient(135deg,#142b50,#30235e)}
+h1{font-size:38px;margin:10px}
+p{color:#c2cee0;line-height:1.7}
+button{padding:12px 18px;border:0;border-radius:10px;background:#5869ec;color:white;font-weight:bold}
+section{padding:25px 17px}
+h2{color:#65dfe3}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.card{background:#142744;border:1px solid #345078;padding:18px;border-radius:15px}
+.card h3{margin:8px 0}
+.card p{font-size:13px}
+.card button{width:100%;margin-top:8px}
+footer{text-align:center;padding:25px;color:#aabbd3}
+#result{color:#60e5c9}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">LEARNOVA 🚀</div>
+<small>LEARN BEYOND LIMITS</small>
+</header>
+
+<div class="hero">
+<h1>Welcome to LEARNOVA</h1>
+<h2>अब Science होगी आसान!</h2>
+<p>RBSE Class 12 Science | हिंदी माध्यम</p>
+<p>Physics • Chemistry • Biology</p>
+<button onclick="document.getElementById('subjects').scrollIntoView()">Start Learning</button>
+</div>
+
+<section id="subjects">
+<h2>📚 हमारे विषय</h2>
+<div class="grid">
+<div class="card">
+<h3>⚡ Physics</h3>
+<p>अध्याय, सूत्र और महत्वपूर्ण प्रश्न</p>
+<button onclick="info('Physics')">Explore</button>
+</div>
+<div class="card">
+<h3>🧪 Chemistry</h3>
+<p>Reactions, Notes और MCQ</p>
+<button onclick="info('Chemistry')">Explore</button>
+</div>
+<div class="card">
+<h3>🧬 Biology</h3>
+<p>Diagrams, Notes और Questions</p>
+<button onclick="info('Biology')">Explore</button>
+</div>
+<div class="card">
+<h3>🔬 Virtual Lab</h3>
+<p>Interactive Science Experiments</p>
+<button onclick="info('Virtual Lab')">Explore</button>
+</div>
+<div class="card">
+<h3>🎯 MCQ Challenge</h3>
+<p>अपना ज्ञान जाँचें</p>
+<button onclick="quiz()">Start Quiz</button>
+</div>
+<div class="card">
+<h3>📝 Mock Test</h3>
+<p>RBSE Exam Preparation</p>
+<button onclick="info('Mock Test')">Explore</button>
+</div>
+</div>
+</section>
+
+<section>
+<h2>🌟 LEARNOVA Mission</h2>
+<p>सीखो, समझो और प्रयोग करो। हमारा लक्ष्य Science की पढ़ाई को रोचक और आसान बनाना है।</p>
+<div id="result"></div>
+</section>
+
+<footer>
+LEARNOVA © 2026<br>
+Learn Beyond Limits ❤️
+</footer>
+
+<script>
+function info(name){
+document.getElementById('result').innerText=
+name+' का पूरा सेक्शन जल्द तैयार होगा!';
+}
+function quiz(){
+let a=confirm('प्रश्न: विद्युत धारा की SI इकाई क्या है?\\nOK = Ampere\\nCancel = फिर सोचें');
+document.getElementById('result').innerText=
+a?'सही जवाब! 🎉':'सही उत्तर: Ampere';
+}
+</script>
+</body>
+</html>
